@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" role="img" aria-labelledby="title">
+<title id="title">On the Porch selects relevant sources for a resident’s question, then Gemini produces an answer with citations.</title>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#49736f"/></marker>
+<rect id="box" width="436" height="66" rx="13"/>
+</defs>
+<rect width="960" height="530" rx="20" fill="#f6f8f6"/>
+<g fill="none" stroke="#49736f" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M480 88V120"/>
+<path d="M480 190V212H242V228"/>
+<path d="M480 190V212H718V228"/>
+<path d="M242 298V318H480V336"/>
+<path d="M718 298V318H480V336"/>
+<path d="M480 406V438"/>
+</g>
+<g fill="#164b47">
+<use href="#box" x="262" y="22"/>
+<use href="#box" x="262" y="442"/>
+</g>
+<g stroke="#78aaa0" stroke-width="2" fill="#e0f1ea">
+<use href="#box" x="262" y="124"/>
+<use href="#box" x="262" y="340"/>
+<use href="#box" x="24" y="232" fill="white"/>
+<use href="#box" x="500" y="232" fill="white"/>
+</g>
+<g text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#183f40">
+<text x="480" y="63" fill="white">Resident’s question</text>
+<text x="480" y="165">Select relevant sources</text>
+<text x="242" y="273">City records and events</text>
+<text x="718" y="273">Local news and community notes</text>
+<text x="480" y="381">Gemini drafts a response</text>
+<text x="480" y="483" fill="white">Answer with citations</text>
+</g>
+</svg>

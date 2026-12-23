@@ -42,15 +42,7 @@ Residents can open a citation to check an answer or flag it for a moderator. Mod
 
 A housing question might call for both city figures and comments from a neighborhood meeting. The assistant can search both sources and bring the findings together in one answer.
 
-```mermaid
-flowchart TD
-    A["Resident’s question"] --> B["Select sources"]
-    B --> C["City records<br/>and events"]
-    B --> D["Local news<br/>and community notes"]
-    C --> E["Gemini"]
-    D --> E
-    E --> F["Answer with sources"]
-```
+![On the Porch selects city or community sources and uses Gemini to answer with citations.](docs/images/architecture.svg)
 
 ### Technology stack
 

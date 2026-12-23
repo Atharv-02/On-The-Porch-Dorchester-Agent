@@ -1,0 +1,110 @@
+# 1️⃣ Python Cache and Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.cache
+
+# 2️⃣ Virtual Environment (venv)
+venv/
+env/
+*.venv
+pip-log.txt
+pip-delete-this-directory.txt
+conda
+on_the_porch/rag stuff/rags/*
+on_the_porch/pocEnv/*
+
+# 3️⃣ Environment Variables (SECURITY: Protect API Keys & Secrets)
+.env
+*.env
+config.json  # If sensitive configs are stored here
+secrets.json
+
+# 4️⃣ Logs and Databases
+llm_query_log.csv
+*.log
+logs/
+*.sqlite
+*.db
+
+
+
+# 5️⃣ Flask & Gunicorn Deployment Files
+instance/
+*.pid
+*.sock
+gunicorn.log
+gunicorn.error.log
+
+# 6️⃣ IDE and Editor Configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+*.sublime-project
+
+# 7️⃣ Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# 8️⃣ Docker and Build Files (If Used)
+docker-compose.yml
+# Dockerfile
+__docker_temp/
+*.dockerfile
+*.whl
+
+# 9️⃣ System Files (Mac & Windows)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 1️⃣0️⃣ Node.js & Frontend Build Files (If Applicable)
+node_modules/
+npm-debug.log*
+yarn.lock
+dist/
+build/
+
+# 1️⃣1️⃣ Miscellaneous
+*.bak
+*.tmp
+*.log
+gemini_api.key.txt
+cookies.txt
+
+# nova
+.nova
+
+# exclude data files from data folders
+**/cache/*
+**/data/*
+!experiment-PIT/public/data/map_2.geojson
+!experiment-PIT/public/data/process_311.ts
+!experiment-PIT/public/data/process_911.ts
+api/datastore/*
+on_the_porch/rag_stuff/data/*
+
+# exception to the rule
+**/cache/.gitkeep
+**/data/.gitkeep
+!api/datastore/.gitkeep 
+!api/datastore/geocoding-community-assets.csv
+!api/datastore/budget_data_dictionary_v1.txt
+!api/datastore/budget_filtered.txt
+!api/datastore/Imagine Boston 2030 Analysis.txt
+!api/datastore/Boston Slow Streets Plan Analysis.txt
+!api/datastore/Boston Anti-Displacement Plan Analysis.txt
+!api/*.sql
+!setup/*.sql
+/on_the_porch/vectordb_new
+on_the_porch/data_ingestion/gmail_token.json
+on_the_porch/data_ingestion/gmail_credentials.json
+on_the_porch/data_ingestion/.email_sync_state.json
+on_the_porch/data_ingestion/.sync_state.json
+on_the_porch/data_ingestion/ingestion_log.jsonl
+on_the_porch/data_ingestion/ontheporch-ebc5a60fc214.json
+on_the_porch/data_ingestion/temp_downloads
+on_the_porch/data_ingestion/reset_table.sql

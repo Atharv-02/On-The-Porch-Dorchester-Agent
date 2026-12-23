@@ -140,7 +140,7 @@ Open [On the Porch locally](http://127.0.0.1:8000) and try asking “What topics
 
 **Student team** — Atharv Gulati, Jitarth Patel, Prajusha Reddy, and Parin Shaik
 
-**Collaborators** — Eric Gordon (MISI), Baria Mustafa (Project Manager), and Maxine Yu (Technical Project Manager)
+**Clients and Managers** — Eric Gordon (MISI), Baria Mustafa (Project Manager), and Maxine Yu (Technical Project Manager)
 
 ## License
 
